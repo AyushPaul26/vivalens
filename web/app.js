@@ -172,7 +172,7 @@
     $('demo-setup').hidden = mode !== 'demo'; $('upload-form').hidden = mode !== 'upload';
     $('comparison-kind').textContent = mode === 'demo' ? 'EXAMPLE' : 'YOUR AUDIO';
     $('comparison-title').textContent = mode === 'demo' ? (state.demo?.title || 'Choose a recording to begin') : 'Bring your own perspective.';
-    document.title = `${mode === 'upload' ? 'Your recordings' : (state.demo?.title || 'Analysis studio')} · SpeakTrace`;
+    document.title = `${mode === 'upload' ? 'Your recordings' : (state.demo?.title || 'Analysis studio')} · VivaLens`;
     renderLibrary(); renderTranscript(); updateAnalyzeState();
     if (mode === 'demo' && !state.demo && state.demos.length) selectDemo(state.demos[0].id);
   }
@@ -348,7 +348,7 @@
     $('transcript-action').textContent = 'Select any word to seek';
     $('chart-caption').textContent = 'Select an interval or word to seek both recordings. Play each track to hear the difference.';
     $('download-json').disabled = !result.id; $('print-report').disabled = !result.id;
-    document.title = `${result.title || 'Analysis result'} · SpeakTrace`;
+    document.title = `${result.title || 'Analysis result'} · VivaLens`;
     if (result.findings?.length) selectFinding(result.findings[0].id, false);
     window.dispatchEvent(new CustomEvent('speaktrace:result', { detail: state.result }));
   }

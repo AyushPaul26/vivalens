@@ -1,0 +1,26 @@
+{
+  "kind": "synthetic_simulation",
+  "description": "Generated timings and text cues; no real audio, LLM or human accuracy claim.",
+  "cases": 404,
+  "deadline_ms": 800,
+  "policies": {
+    "fixed": "450 ms silence",
+    "adaptive": "350\u20131000 ms based on observed transcript tail"
+  },
+  "fixed": {
+    "n": 404,
+    "premature": 240,
+    "missed_deadline": 0,
+    "median_latency_ms": 450.0,
+    "p95_latency_ms": 450,
+    "completed_without_interrupt": 164
+  },
+  "adaptive": {
+    "n": 404,
+    "premature": 132,
+    "missed_deadline": 4,
+    "median_latency_ms": 350.0,
+    "p95_latency_ms": 350,
+    "completed_without_interrupt": 272
+  }
+}

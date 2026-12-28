@@ -1,0 +1,10 @@
+{
+  "transcript": "I used a hash map to store frequencies.",
+  "true_end_ms": 2500,
+  "reply_ms": 2800,
+  "quotes": [
+    "hash map",
+    "binary tree"
+  ],
+  "trace_kind": "synthetic_example"
+}

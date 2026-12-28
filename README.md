@@ -1,4 +1,19 @@
-# SpeakTrace
+# VivaLens
+
+> **Provenance and scope:** VivaLens is a December 28, 2026 derivative of the original [SpeakTrace](https://github.com/AyushPaul26/speaktrace), upstream commit `844fc4b64203ae174f5577ce89237f9a58070fad` (October 2026). It preserves upstream history, credits, license and existing evaluation limitations. It is not new work written entirely during the IICPC Winter AI Hackathon, and is not asserted eligible for that competition. The original deployed website and linked demo are SpeakTrace, not a VivaLens deployment.
+
+### New in VivaLens
+
+An offline **Interview QA Lab** measures simulated premature interruption, response delay and missed deadlines, comparing two transparent endpoint policies. Import a real independently annotated interviewer trace through the CLI to audit timing and literal feedback evidence. It evaluates interviewer behavior, not candidate merit, and does not make hiring recommendations.
+
+```sh
+python -m interview_lab benchmark
+python -m interview_lab audit docs/example-interview-trace.json
+python -m unittest discover -s tests -p test_interview_lab.py -v
+```
+
+Open `web/interview-lab.html` in a browser (no API key needed). The benchmark is synthetic, not a real live AI performance claim. See [research notes](docs/INTERVIEW_LAB.md).
+
 
 **Hear it. See it. Refine it.** A speech comparison studio for Track C of the Multimodal AI Hackathon 2026. Supports free local CPU or optional NVIDIA inference and a Vercel CPU deployment adapter.
 
